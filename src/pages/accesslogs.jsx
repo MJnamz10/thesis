@@ -1,6 +1,8 @@
 import React from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import "../css/accesslogs.css";
+import { UserPen } from 'lucide-react';
+
 
 export default function AccessLogs() {
   const navigate = useNavigate();
@@ -21,16 +23,6 @@ export default function AccessLogs() {
           Dashboard
         </div>
 
-        {/*<div
-          className={
-            location.pathname === "/qrscanner" ? "active-item" : "item"
-          }
-          onClick={() => navigate("/qrscanner")}
-        >
-          <img src="/images/icon (1).png" className="icon2" alt="icon" />
-          QR Scanner
-        </div>*/}
-
         <div
           className={
             location.pathname === "/accesslogs" ? "active-item" : "item"
@@ -39,6 +31,15 @@ export default function AccessLogs() {
         >
           <img src="/images/Icon (2).png" className="icon3" alt="icon" />
           Access Logs
+        </div>
+          <div
+          className={
+            location.pathname === "/managestudentrecords" ? "active-item" : "item"
+          }
+          onClick={() => navigate("/managestudentrecords")}
+        >
+          <UserPen className="icon2" alt="icon" />
+          Manage Student Records
         </div>
       </div>
 
